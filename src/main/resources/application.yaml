@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: tftatics
+  messages:
+    encoding: UTF-8
+    basename: messages
+  datasource:
+    url: ${DATABASE_URL}
+    username: ${DATABASE_USERNAME}
+    password: ${DATABASE_PASSWORD}
+
